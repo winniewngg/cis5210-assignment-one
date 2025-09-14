@@ -1,0 +1,117 @@
+body, h2, h3, input, select, button, label {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f8f9fa;
+  color: #000;
+  max-width: 420px; 
+  margin: auto;
+  border: 1px solid #ccc;
+}
+
+.header {
+  background-color: #021e5c;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 10px;
+}
+
+.logo {
+  height: 75px;
+  width: auto;
+}
+
+.login-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.content {
+  padding: 0; 
+}
+
+.section-title {
+  background-color: #a60000; 
+  color: white;
+  padding: 10px 14px;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 14px;
+  width: 100%;
+}
+
+.search-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0 14px 20px; 
+}
+
+.search-form select,
+.search-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.search-form label {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  line-height: 1.4;
+}
+
+.search-btn {
+  background-color: #021e5c; 
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.section-header {
+  background-color: #e9ecef;  
+  color: #333;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 10px 14px;
+  text-transform: uppercase;
+  width: 100%;               
+  box-sizing: border-box;
+}
+
+.nav-btn {
+  background-color: #021e5c;
+  color: white;
+  border: none;
+  padding: 12px;
+  margin: 10px 14px;
+  width: calc(100% - 28px); 
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 4px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.carts select {
+  width: calc(100% - 28px);
+  margin: 0 14px 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+}
